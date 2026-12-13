@@ -60,7 +60,7 @@ In this case, however, I will not be using any editing software. Instead, I will
 Before starting with the tutorial, though, I need to be crystal clear. **I do not think that R and any of their image-manipulation packages or, more generally, a programming language, can fully replace an image editing software such as Photoshop or [GIMP](https://gimp.org)**[^2]. After all, they are made for different purposes and with different audiences in mind.
 
 [^2]: GIMP is an excellent Free/Libre OpenSource software for image manipulation, very similar (feature-wise) to Photoshop. You can visit the official website <https://gimp.org>\
-    ![GIMP\'s mascot: Wilbert](https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/The_GIMP_icon_-_gnome.svg/240px-The_GIMP_icon_-_gnome.svg.png)
+    ![GIMP's mascot: Wilbert](https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/The_GIMP_icon_-_gnome.svg/240px-The_GIMP_icon_-_gnome.svg.png)
 
 However, that doesn't mean that using R for handling images doesn't make sense at all. On the contrary! There are a number of cases where manipulating images from code makes a lot of sense:
 
@@ -714,4 +714,4 @@ So, all in all, while not that popular, using coding for image manipulation make
 
 ## Resources
 
--   <https://ropensci.org/blog/2019/09/27/ropensci-docs/>
+- <https://ropensci.org/blog/2019/09/27/ropensci-docs/>
