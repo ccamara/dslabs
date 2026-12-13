@@ -284,7 +284,7 @@
     "href": "slides/2025-06-24_dgn-doctoral-school/index.html#example",
     "title": "Data visualizations as methods …for discovering dinosaurs!",
     "section": "Example",
-    "text": "Example\nConsider this dataset containing three columns and 1846 rows:\n\n\n\n\n\n\n\ncategory\nx\ny\n\n\n\n\n9\n82.14431\n33.19522\n\n\n4\n49.94724\n48.22958\n\n\n3\n27.43925\n51.71208\n\n\n13\n70.51280\n53.71800\n\n\n8\n29.29278\n59.79200\n\n\n3\n25.58348\n82.91489\n\n\n6\n37.94978\n26.52175\n\n\n2\n27.93952\n50.98506\n\n\n4\n69.50026\n27.13602\n\n\n2\n37.14204\n49.74199\n\n\n13\n38.71790\n84.87180\n\n\n8\n95.26053\n46.00883\n\n\n1\n65.47595\n14.27459\n\n\n7\n95.59342\n33.23413\n\n\n3\n51.83564\n52.33577\n\n\n\n\n\nFigure 1: Table showing random 15 rows of our dataset to have a sense of our data."
+    "text": "Example\nConsider this dataset containing three columns and 1846 rows:\n\n\n\n\n\n\n\ncategory\nx\ny\n\n\n\n\n3\n75.23997\n17.03185\n\n\n3\n27.63997\n51.39910\n\n\n9\n45.61744\n78.11997\n\n\n1\n67.75980\n72.42120\n\n\n2\n38.71490\n76.39698\n\n\n11\n78.75724\n53.33262\n\n\n8\n45.34265\n13.90881\n\n\n3\n75.74656\n17.10572\n\n\n9\n82.14431\n33.19522\n\n\n11\n69.64702\n44.04445\n\n\n1\n35.90361\n91.11186\n\n\n1\n78.07942\n93.13332\n\n\n3\n50.45885\n17.03858\n\n\n7\n65.25639\n32.85410\n\n\n9\n51.47346\n79.15987\n\n\n\n\n\nFigure 1: Table showing random 15 rows of our dataset to have a sense of our data."
   },
   {
     "objectID": "slides/2025-06-24_dgn-doctoral-school/index.html#section-18",
