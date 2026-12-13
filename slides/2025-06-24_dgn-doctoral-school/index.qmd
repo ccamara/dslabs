@@ -35,22 +35,22 @@ datasaurus <- read.csv("data/datasaurus.csv")
 
 # Outline {background-color="rgba(108,183,255,0.4)"}
 
--   13.30-14.30: Talk
--   14.30-15.00: Break
--   15.00-16.00: Hands-on: Create your own visualisation
+- 13.30-14.30: Talk
+- 14.30-15.00: Break
+- 15.00-16.00: Hands-on: Create your own visualisation
 
 # Disclaimer {background-color="rgba(241,151,127,0.8) "}
 
 ::: incremental
--   Some ideas and materials used here are from the [MAsc in Data Visualization](https://warwick.ac.uk/fac/cross_fac/cim/apply-to-study/masters-programmes/visualisation/) taught at the Centre for Interdisciplinary Methodologies at the University of Warwick. Thanks to their authors: Greg McInerny, Cagatay Turkay, Timothy Monteath
+- Some ideas and materials used here are from the [MAsc in Data Visualization](https://warwick.ac.uk/fac/cross_fac/cim/apply-to-study/masters-programmes/visualisation/) taught at the Centre for Interdisciplinary Methodologies at the University of Warwick. Thanks to their authors: Greg McInerny, Cagatay Turkay, Timothy Monteath
 
--   Other ideas are from the DNG Research Fund 2024 m project ["Can Digital Goods be Neutral?"](https://digitalgood.net/dg-research/can-digital-goods-be-neutral-evaluating-openstreetmaps-equity-through-participatory-data-visualisation/). Thanks to all those involved: Timothy Monteath, Selene Yang, Silvia Ribera Alfaro, Alejandra Canclini.
+- Other ideas are from the DNG Research Fund 2024 m project ["Can Digital Goods be Neutral?"](https://digitalgood.net/dg-research/can-digital-goods-be-neutral-evaluating-openstreetmaps-equity-through-participatory-data-visualisation/). Thanks to all those involved: Timothy Monteath, Selene Yang, Silvia Ribera Alfaro, Alejandra Canclini.
 
--   This is not a course on how to do (good) data visualisations (there are entire degrees for that!)
+- This is not a course on how to do (good) data visualisations (there are entire degrees for that!)
 
--   Impossible to provide a training on data vis in 2h.
+- Impossible to provide a training on data vis in 2h.
 
-    -   Plenty of training and videos that promise tools or tricks about data vis
+  - Plenty of training and videos that promise tools or tricks about data vis
 :::
 
 # Setting the expectations
@@ -61,11 +61,11 @@ datasaurus <- read.csv("data/datasaurus.csv")
 
 ::::: columns
 ::: {.column width="50%"}
--   **Tools:** Tableau, Power BI, Javascript libraries, Observable, Python, R...
+- **Tools:** Tableau, Power BI, Javascript libraries, Observable, Python, R...
 
--   **Chart types**: sunburst, sankey, spyder, violin, lollypop...
+- **Chart types**: sunburst, sankey, spyder, violin, lollypop...
 
--   **Recipes / Tricks:** to do specific tasks: sorting, adding interactivity, compositing images...
+- **Recipes / Tricks:** to do specific tasks: sorting, adding interactivity, compositing images...
 :::
 
 ::: {.column width="50%"}
@@ -81,24 +81,24 @@ datasaurus <- read.csv("data/datasaurus.csv")
 
 They all are important stuff:
 
--   **Tools** define what we can and can't do, and how we do it (consider affordances, workflows, price, features...)
+- **Tools** define what we can and can't do, and how we do it (consider affordances, workflows, price, features...)
 
--   Choosing the right **Chart types** is not trivial, and play a key role in succeeding or failing at what we want to do with data vis.
+- Choosing the right **Chart types** is not trivial, and play a key role in succeeding or failing at what we want to do with data vis.
 
--   **Recipes / Tricks** are ideal to quickly learn specific, frequent tasks.
+- **Recipes / Tricks** are ideal to quickly learn specific, frequent tasks.
 :::
 
 :::: {.column width="50%"}
 ::: {.fragment fragment-index="1"}
 ### ...But
 
--   They are usually subject to trends or commercial interests (Newer != better)
+- They are usually subject to trends or commercial interests (Newer != better)
 
-    -   New chart types and software are constantly created (also, see @wickham2010)
+  - New chart types and software are constantly created (also, see @wickham2010)
 
--   Too specific, difficult to generalise from or start from
+- Too specific, difficult to generalise from or start from
 
--   Data visualisations are way [more than a series of technical choices]{.highlight-text}.
+- Data visualisations are way [more than a series of technical choices]{.highlight-text}.
 
 ![Florence Nightingale created the famous (and still trendy!) Coxcomb diagram in 1858!](https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Nightingale-mortality.jpg/1024px-Nightingale-mortality.jpg)
 :::
@@ -107,11 +107,11 @@ They all are important stuff:
 
 # Aims {background-color="rgba(81,215,193,0.8)"}
 
--   Critically understand data visualisations
+- Critically understand data visualisations
 
-    -   how can we use them in research
+  - how can we use them in research
 
--   Provide criteria to get started
+- Provide criteria to get started
 
 ::: fragment
 Do not expect recipes, and expect to leave with more questions than when you started.
@@ -242,21 +242,21 @@ Let's see what we've learnt:
 :::
 
 ::: incremental
--   We may have an understanding of what Data Visualisations are, but defining them is not always easy.
+- We may have an understanding of what Data Visualisations are, but defining them is not always easy.
 
--   What defines a data visualisation are not **types** (scatterplots, pie, bars...)
+- What defines a data visualisation are not **types** (scatterplots, pie, bars...)
 
-    -   Actually, we've seen visualisations that do not fit in a particular type of chart (see Grammar of Graphics [@wickham2010] )
+  - Actually, we've seen visualisations that do not fit in a particular type of chart (see Grammar of Graphics [@wickham2010] )
 
--   ...nor the **tools** used to generate them (e.g. Babylon map)
+- ...nor the **tools** used to generate them (e.g. Babylon map)
 
--   ...nor their **visual qualities** or **complexity** (e.g. scatterplot)
+- ...nor their **visual qualities** or **complexity** (e.g. scatterplot)
 
--   ... or their **accuracy**, even!
+- ... or their **accuracy**, even!
 
--   They all have something in common... **data**!
+- They all have something in common... **data**!
 
-    -   **Mapping data** to specific features (colours, shapes, position...)
+  - **Mapping data** to specific features (colours, shapes, position...)
 :::
 :::::
 :::::::
@@ -267,23 +267,23 @@ Let's see what we've learnt:
 ::: {.column width="50%"}
 There's a constant in every definition: Data.
 
--   Data vis needs data.
+- Data vis needs data.
 
--   Data can be of different types -\> Defines what we can/can't do with it
+- Data can be of different types -\> Defines what we can/can't do with it
 
-    -   format
+  - format
 
-    -   structure
+  - structure
 
--   Data manipulation comes hand in hand with data visualisation
+- Data manipulation comes hand in hand with data visualisation
 
-    -   Filtering
+  - Filtering
 
-    -   Reshaping
+  - Reshaping
 
-    -   Modifying
+  - Modifying
 
-    -   ...
+  - ...
 :::
 
 ::: {.column width="50%"}
@@ -314,11 +314,11 @@ We can create great data visualisations with totally wrong data!. Source: Tyler 
 > ::: {style=".r-fit-text"}
 > Visualizations are often described by the [constraints from which they were designed]{.highlight-text}:
 >
-> -   the [resources needed]{.highlight-text} (data, media...)
+> - the [resources needed]{.highlight-text} (data, media...)
 >
-> -   the [task]{.highlight-text} to be enabled (to locate, compare, reflect)
+> - the [task]{.highlight-text} to be enabled (to locate, compare, reflect)
 >
-> -   the [context of use]{.highlight-text} (e.g. users, situation, device).
+> - the [context of use]{.highlight-text} (e.g. users, situation, device).
 >
 > [@mcinerny2018]
 > :::
@@ -383,15 +383,15 @@ Hans Rosling's famous presentation skills include the use of good data visualisa
 
 ::::: columns
 ::: {.column width="50%"}
--   This is a (long) iterative process of continuous refinement.
+- This is a (long) iterative process of continuous refinement.
 
--   To make information memorable, we need to consider:
+- To make information memorable, we need to consider:
 
-    -   **Audience and literacies** \<\> chart types and texts
+  - **Audience and literacies** \<\> chart types and texts
 
-    -   **Aesthetics**: how we map data into colours, shapes, sizes, position...
+  - **Aesthetics**: how we map data into colours, shapes, sizes, position...
 
-    -   **Activation**: titles, labels, fonts... messages... anything we neeed to make sure that the message we want to convey is understood.
+  - **Activation**: titles, labels, fonts... messages... anything we neeed to make sure that the message we want to convey is understood.
 :::
 
 ::: {.column width="50%"}
@@ -409,17 +409,17 @@ Here, we want data visualisations to be [quick]{.highlight-text} and provide [**
 
 We may want to interrogate our data to:
 
--   Discover
+- Discover
 
--   Search
+- Search
 
--   Query
+- Query
 
--   Identify trends, outliers, features
+- Identify trends, outliers, features
 
--   Understand attributes (distribution, correlation...)
+- Understand attributes (distribution, correlation...)
 
--   ...
+- ...
 :::
 
 ::: {.column width="60%"}
@@ -510,19 +510,19 @@ This famous dataset is called [`datasaurus dozen`](https://en.wikipedia.org/wiki
 
 Here the importance lies more on Speed than aesthetics:
 
--   They are part of a process: they need to be easy to generate and adapt
+- They are part of a process: they need to be easy to generate and adapt
 
-    -   Usually hand-in-hand with data manipulation
+  - Usually hand-in-hand with data manipulation
 
-    -   Integrated in the research workflow
+  - Integrated in the research workflow
 
-    -   Importance of programming languages (R, Python) or Visual Programming Languages (Orange)
+  - Importance of programming languages (R, Python) or Visual Programming Languages (Orange)
 
--   They need to be understandable by the researcher/research team/reviewers
+- They need to be understandable by the researcher/research team/reviewers
 
-    -   labels, titles... are less important here
+  - labels, titles... are less important here
 
-    -   academic audience only -\> scientific types (e.g., boxplots...) are welcome
+  - academic audience only -\> scientific types (e.g., boxplots...) are welcome
 
 # As artistic expression
 
@@ -548,8 +548,8 @@ Here the importance lies more on Speed than aesthetics:
 
 ## Summary
 
--   Data visualisations have so much in common with design[^1] that they can become design objects by themselves!
-    -   Data may be informing/generating the design, but those patterns may not be explicit nor evident
+- Data visualisations have so much in common with design[^1] that they can become design objects by themselves!
+  - Data may be informing/generating the design, but those patterns may not be explicit nor evident
 
 [^1]: Design choices, design principles, design patterns... see communicating section
 
@@ -561,9 +561,9 @@ Halfway between the previous examples. This is a whole research process.
 
 Because Data vis need data which can be represented in different ways, and different representations convey different messages, [they are excellent mechanisms to]{.highlight-text}:
 
--   **articulate discussions** about the data that is available or is missing, and how is represented or hidden... and what is it telling
--   **enquiry about data** and surfacing key concepts that may have been hidden otherwise.
--   **empower** communities involved
+- **articulate discussions** about the data that is available or is missing, and how is represented or hidden... and what is it telling
+- **enquiry about data** and surfacing key concepts that may have been hidden otherwise.
+- **empower** communities involved
 :::
 
 ::: {.column width="55%"}
@@ -648,9 +648,9 @@ on principles of **openness** and **neutrality**
 ## What? {.center}
 
 ::: r-fit-text
--   Is OSM as neutral as it claims to be?
--   How is the notion of neutrality being implemented?
--   How is 'neutrality' affecting other, underrepresented demographics?
+- Is OSM as neutral as it claims to be?
+- How is the notion of neutrality being implemented?
+- How is 'neutrality' affecting other, underrepresented demographics?
 :::
 
 ## How? {.smaller}
@@ -669,8 +669,8 @@ GeoChicas is a collective of feminist women linked to OpenStreetMap, originally 
 ::: {.column width="50%"}
 Data visualisations as a method to:
 
--   think about data (and representation)
--   communicate and surface controversies
+- think about data (and representation)
+- communicate and surface controversies
 :::
 :::::
 ::::::
@@ -716,19 +716,19 @@ Planning a series of workhops aimed at **creating maps that address particular n
 
 Prompts:
 
--   Aim: what would you want the map to help you with?
+- Aim: what would you want the map to help you with?
 
--   Iconography: how are the icons being used?
+- Iconography: how are the icons being used?
 
--   Information being displayed or not: what do you want to be seen? How would you like it to be represented?
+- Information being displayed or not: what do you want to be seen? How would you like it to be represented?
 
 Audience:
 
--   **People from non-hegemonic demographics** (women, racialized, LGTBQ+) who feel that current maps do not sufficiently address their needs.
+- **People from non-hegemonic demographics** (women, racialized, LGTBQ+) who feel that current maps do not sufficiently address their needs.
 
--   **Map enthusiasts**, Data visualization enthusiasts and OpenStreetMap users with a keen interest in EDI issues.
+- **Map enthusiasts**, Data visualization enthusiasts and OpenStreetMap users with a keen interest in EDI issues.
 
--   **Activists**, Researchers, or people sensitive to EDI issues and inequalities (we will particularly welcome people interested in issues related to gender, race or queer topics).
+- **Activists**, Researchers, or people sensitive to EDI issues and inequalities (we will particularly welcome people interested in issues related to gender, race or queer topics).
 
 You are invited!
 :::
@@ -754,15 +754,15 @@ You are invited!
 
 ## Tools
 
-[![RawGraphs (<https://www.rawgraphs.io/>)](assets/RAWGraphs.png)](https://www.rawgraphs.io/)
+[![RawGraphs (\<https://www.rawgraphs.io/\>)](assets/RAWGraphs.png)](https://www.rawgraphs.io/)
 
 ##  {data-menu-title="DataWrapper"}
 
-[![DataWrapper (<https://www.datawrapper.de/>)](assets/Datawrapper-Create-charts-maps-and-tables.png)](https://www.datawrapper.de/)
+[![DataWrapper (\<https://www.datawrapper.de/\>)](assets/Datawrapper-Create-charts-maps-and-tables.png)](https://www.datawrapper.de/)
 
 ##  {.smaller data-menu-title="Plotly"}
 
-[![Plotly's [Chart Studio](https://chart-studio.plotly.com/)](assets/Online-Graph-Maker-Plotly-Chart-Studio.png){height="600"}](https://chart-studio.plotly.com/)
+[![Plotly's \[Chart Studio\](https://chart-studio.plotly.com/)](assets/Online-Graph-Maker-Plotly-Chart-Studio.png){height="600"}](https://chart-studio.plotly.com/)
 
 Plotly is an opensource library for interactive visualisations using R and Python. Chart Studio provides an interface to generate visualisations and code for free.
 
@@ -770,13 +770,13 @@ Plotly is an opensource library for interactive visualisations using R and Pytho
 
 After deconstructing how we understand data vis, it may seem we are agin at the start point, but we have acquired a refreshed undersanding about:
 
--   What data visualisations are and how are can be used (in research)
-    -   They can be way more than mere communicative artifacts that come at the end of the process
--   Some criteria and key concepts to consider when creating good<sup>\*</sup> data visualisations
+- What data visualisations are and how are can be used (in research)
+  - They can be way more than mere communicative artifacts that come at the end of the process
+- Some criteria and key concepts to consider when creating good<sup>\*</sup> data visualisations
 
 Also:
 
--   You've learnt about useful tools and resources to get started with!
+- You've learnt about useful tools and resources to get started with!
 
 You're now equipped with the basics to get started this amazing path! (if you want to)
 
@@ -822,21 +822,21 @@ You're now equipped with the basics to get started this amazing path! (if you wa
 ::: {.column width="40%"}
 **Data**
 
--   Our World in Data: <https://ourworldindata.org/data>
+- Our World in Data: <https://ourworldindata.org/data>
 
--   London Data Store: <https://data.london.gov.uk/dataset/> (you can use this [exploration tool](https://data.london.gov.uk/london-area-profiles/))
+- London Data Store: <https://data.london.gov.uk/dataset/> (you can use this [exploration tool](https://data.london.gov.uk/london-area-profiles/))
 
--   Your own data!
+- Your own data!
 
 **Software:**
 
--   RawGraphs: <https://www.rawgraphs.io/>
+- RawGraphs: <https://www.rawgraphs.io/>
 
--   DataWrapper: <https://www.datawrapper.de/>
+- DataWrapper: <https://www.datawrapper.de/>
 
--   PLotly 's Chart Studio: <https://chart-studio.plotly.com/>
+- PLotly 's Chart Studio: <https://chart-studio.plotly.com/>
 
--   Your preferred software!
+- Your preferred software!
 :::
 :::::
 
