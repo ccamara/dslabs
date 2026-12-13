@@ -6,3 +6,6 @@
 /.quarto/
 
 _site/
+
+/env/
+**/*.quarto_ipynb
